@@ -26,6 +26,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="en"
       className={`${outfit.variable} ${syne.variable} dark h-full antialiased`}
+      data-scroll-behavior="smooth"
     >
       <body className="relative flex min-h-full flex-col">
         <SiteHeader />

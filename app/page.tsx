@@ -50,13 +50,13 @@ const services = [
   },
   {
     title: "Commercial",
-    href: "/services/roofing",
+    href: "/contact",
     image: "/images/roofer.jpg",
     copy: "Exterior work for businesses and property owners who need reliable scheduling and cleanup.",
   },
   {
     title: "Storm & Emergency",
-    href: "/services/roofing/roof-replacement",
+    href: "/contact",
     image: "/images/house-roof.jpg",
     copy: "Fast response for storm damage, leaks, and urgent repairs during business hours.",
   },

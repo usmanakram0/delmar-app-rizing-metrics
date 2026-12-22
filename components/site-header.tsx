@@ -41,19 +41,19 @@ export function SiteHeader() {
   return (
     <header
       className={cn(
-        "fixed inset-x-0 z-50 transition-[top,padding] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]",
+        "fixed inset-x-0 z-50 transition-[top,padding] duration-700 ease-[cubic-bezier(0.22,1,0.36,1)]",
         floating ? "top-3 px-3 sm:px-4" : "top-0 px-0",
       )}>
       <div
         className={cn(
-          "mx-auto flex items-center justify-between gap-4 transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]",
+          "mx-auto flex w-full items-center justify-between gap-4 border transition-[max-width,height,padding,border-radius,border-color,background-color,box-shadow,backdrop-filter] duration-700 ease-[cubic-bezier(0.22,1,0.36,1)]",
           floating
-            ? "h-[68px] max-w-6xl rounded-full border border-white/12 bg-[#0b1020]/88 px-4 shadow-[0_12px_40px_rgba(0,0,0,0.28)] backdrop-blur-xl sm:px-5"
+            ? "h-[68px] max-w-6xl rounded-[34px] border-white/12 bg-transparent px-4 shadow-[0_12px_40px_rgba(0,0,0,0.28)] backdrop-blur-xl sm:px-5"
             : cn(
-                "h-[84px] max-w-none px-4 sm:px-6",
+                "h-[84px] max-w-full rounded-none px-4 shadow-none backdrop-blur-none sm:px-6",
                 isHome
-                  ? "bg-transparent"
-                  : "border-b border-white/10 bg-[#0b1020]",
+                  ? "border-transparent bg-transparent"
+                  : "border-x-transparent border-t-transparent border-b-white/10 bg-[#0b1020]",
               ),
         )}>
         <Link href="/" className="relative z-10 flex items-center gap-3">
@@ -192,9 +192,29 @@ export function SiteHeader() {
             side="right"
             className="w-[88vw] border-white/10 bg-[#0b1020] text-white">
             <SheetHeader>
-              <SheetTitle className="text-white">Menu</SheetTitle>
+              <SheetTitle className="text-white">
+                <Link
+                  href="/"
+                  className="relative z-10 flex items-center gap-3">
+                  <Image
+                    src="/logo/logo.png"
+                    alt=""
+                    width={40}
+                    height={40}
+                    className="size-10 rounded-full object-cover ring-1 ring-white/20"
+                  />
+                  <span className="leading-tight sm:block">
+                    <span className="block font-heading text-sm font-bold tracking-[0.16em] text-white uppercase">
+                      Delmar
+                    </span>
+                    <span className="block text-xs text-white/65">
+                      Roofing & Siding
+                    </span>
+                  </span>
+                </Link>
+              </SheetTitle>
             </SheetHeader>
-            <div className="flex flex-col gap-2 px-4 pb-8">
+            <div className="mobile-nav-scroll flex min-h-0 flex-1 flex-col gap-2 overflow-y-auto overscroll-contain px-4 pb-8">
               <MobileLink href="/" onClick={() => setOpen(false)}>
                 Home
               </MobileLink>
@@ -237,13 +257,13 @@ export function SiteHeader() {
               </MobileLink>
               <a
                 href={site.phoneHref}
-                className="mt-2 inline-flex h-12 items-center justify-center rounded-full border border-white/15 text-sm">
+                className="mt-2 py-2 inline-flex h-12 items-center justify-center rounded-full border border-white/15 text-sm">
                 Call {site.phone}
               </a>
               <Link
                 href="/contact"
                 onClick={() => setOpen(false)}
-                className="btn-glow inline-flex h-12 items-center justify-center rounded-full bg-primary text-sm font-semibold text-primary-foreground">
+                className="btn-glow py-2 inline-flex h-12 items-center justify-center rounded-full bg-primary text-sm font-semibold text-primary-foreground">
                 Get a Free Estimate
               </Link>
             </div>

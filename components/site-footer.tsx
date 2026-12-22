@@ -13,7 +13,13 @@ export function SiteFooter() {
         <div className="md:col-span-2">
           <div className="flex items-center gap-3">
             <span className="relative size-14 overflow-hidden rounded-full ring-2 ring-primary/40">
-              <Image src="/logo/logo.png" alt="" fill sizes="56px" className="object-cover" />
+              <Image
+                src="/logo/logo.png"
+                alt="Delmar Roofing and Siding logo"
+                fill
+                sizes="56px"
+                className="object-cover"
+              />
             </span>
             <div>
               <p className="font-heading text-lg font-bold">{site.name}</p>

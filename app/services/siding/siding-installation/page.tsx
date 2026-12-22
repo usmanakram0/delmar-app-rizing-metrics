@@ -1,7 +1,13 @@
-import { PageStub } from "@/components/page-stub";
+import type { Metadata } from "next"
+import { ServiceDetail } from "@/components/service-detail"
+import { sidingInstallation } from "@/lib/inner-pages"
+
+export const metadata: Metadata = {
+  title: "Siding Installation | Delmar Roofing and Siding",
+  description:
+    "New siding installation for Delaware homes with worn or failing exteriors.",
+}
 
 export default function SidingInstallationPage() {
-  return (
-    <PageStub eyebrow="Siding" title="Siding Installation" copy="Pending..." />
-  );
+  return <ServiceDetail content={sidingInstallation} />
 }
