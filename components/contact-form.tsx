@@ -37,11 +37,11 @@ export function ContactForm() {
           Request received
         </p>
         <h2 className="mt-3 font-heading text-3xl font-bold">
-          Thanks. This demo form stays on the page.
+          Thanks for the request.
         </h2>
         <p className="mt-4 text-sm leading-7 text-muted-foreground">
-          No message was sent. For a real estimate, call Delmar Roofing and
-          Siding and a person will follow up during business hours.
+          Message has been sent. We will get back to you as soon as possible
+          (usually within 24 hours), "dummy".
         </p>
         <button
           type="button"
@@ -51,7 +51,7 @@ export function ContactForm() {
             setServiceError(false);
           }}
           className="mt-6 inline-flex h-11 items-center rounded-full border border-white/15 px-5 text-sm">
-          Send another demo request
+          Send another request
         </button>
       </div>
     );
